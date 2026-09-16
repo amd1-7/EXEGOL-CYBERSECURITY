@@ -17,7 +17,7 @@ Ensuite j'ai regardé le fichier `robots.txt` et j'ai vu qu'il cachait un dossie
 password to my super future 42sh: 8ES7_SHeLL_Ev4H
 ```
 
-À ce moment-là j'ai tout de suite essayé de me connecter en SSH avec ce nom d'utilisateur et ce mot de passe, mais ça n'a pas marché (Permission denied).
+À ce moment-là j'ai tout de suite essayé de me connecter en SSH avec ce nom d'utilisateur et ce mot de passe, mais ça n'a pas marché.
 
 J'ai donc utilisé `gobuster` pour trouver d'autres pages sur le site web, et j'ai trouvé `login.php` et `portal.php`. 
 Je suis allé sur la page de connexion, j'ai entré les identifiants trouvés et cette fois ça a marché ! J'ai été redirigé sur un portail qui proposait un "Shell Panel" pour taper des commandes directement sur le serveur avec l'utilisateur `www-data`.
