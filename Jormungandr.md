@@ -16,6 +16,7 @@ le 1er est un poème le second est un fichier binaire. j'ai enregistré le binai
 ```python
 import pickle
 from bitstring import BitArray
+from natsort import natsorted
 
 with open('yggdrasil.cache', 'r') as f:
     contenu = f.read().strip()
@@ -24,7 +25,7 @@ flux = BitArray(bin=contenu)
 
 donnees = pickle.loads(flux.bytes)
 print(type(donnees))
-print(donnees)
+print(natsorted(donnees,key=lambda x: x[0]))
 ```
 ce qui donne
 ```bash
